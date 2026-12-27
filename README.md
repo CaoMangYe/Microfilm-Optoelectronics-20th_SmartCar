@@ -3,7 +3,7 @@
 ## 该开源代码仅供学习参考，不得进行商用
 ## 交流学习请加:草莽也（B站同名，可获取联系方式与粉丝群）
 ### 相关说明：
-#### 20届智能汽车竞赛赛题规则：https://blog.csdn.net/zhuoqingjoking97298/article/details/143673441?ops_request_misc=&request_id=&biz_id=102&utm_term=20%E5%B1%8A%E6%99%BA%E8%83%BD%E8%BD%A6&utm_medium=distribute.pc_search_result.none-task-blog-2~all~sobaiduweb~default-2-143673441.142^v102^pc_search_result_base1&spm=1018.2226.3001.4187
+#### 20届智能汽车竞赛赛题规则：https://blog.csdn.net/zhuoqingjoking97298/article/details/143673441
 #### 作品运行视频可见b站主页：草莽也
 go函数为图像总识别函数，所处理图像数组为uint8 imgGray[IMG_H][IMG_W]，调用前需要将获取图像复制至 imgGray[IMG_H][IMG_W]数组中。
 go函数各个部分以及相关函数调用皆有相关注释，具体细节不详细注释，愿学习者自由主观能动性。
